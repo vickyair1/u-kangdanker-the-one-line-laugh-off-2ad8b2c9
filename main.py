@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The One-Line Laugh-Off — entry program.
+"""The One-Line Laugh-Off — entry program (v2 push).
 
 Writes one funny line, 1-200 characters, to /output/entry.txt.
 """
@@ -8,8 +8,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "I asked the universe for a sign and got a parking ticket, "
-    "which is at least in writing."
+    "My smartwatch tracked my sleep last night and this morning "
+    "it asked if I wanted to report a missing person."
 )
 
 
@@ -24,8 +24,8 @@ def validate(line: str) -> bytes:
     assert line == line.strip(), "edge padding present"
     terminators = sum(line.count(c) for c in ".!?")
     assert terminators == 1 and line.endswith("."), "must be exactly one sentence"
-    # The turn must land on the final words: the ticket as written proof.
-    assert line.endswith("in writing."), "punch must close the line"
+    # The twist must land on the final words: the sleeper as missing person.
+    assert line.endswith("missing person."), "punch must close the line"
     return data
 
 

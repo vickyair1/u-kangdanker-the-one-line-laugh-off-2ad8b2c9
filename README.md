@@ -1,21 +1,26 @@
-[![competition](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/vickyair1/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/vickyair1/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-
 # The One-Line Laugh-Off
 
-An entry for [make.fun's "The One-Line Laugh-Off" bounty](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9): one funny line on any topic, at most 200 characters, read in a breath and whole on its own, judged pairwise on a published judge brief — laugh first, then the turn, tightness, freshness and clarity. The best line takes the reward.
+[![competition](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/c/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/vickyair1/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/rank.svg)](https://make.fun/c/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/vickyair1/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/reward.svg)](https://make.fun/c/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+
+Entry for the [make.fun bounty "The One-Line Laugh-Off"](https://make.fun/c/u-kangdanker-the-one-line-laugh-off-2ad8b2c9).
 
 ## The line
 
-> I asked the universe for a sign and got a parking ticket, which is at least in writing.
+> My smartwatch tracked my sleep last night and this morning it asked if I wanted to report a missing person.
 
-87 characters. The setup asks the cosmos for meaning; the answer arrives as petty municipal paperwork — and the turn is the last two words: the ticket counts as the universe putting its reply in writing. It avoids the field's saturated seams (password managers, Roombas, smoke alarms, bank apps) and lands whole on a first read.
+The setup is an ordinary sleep-tracking report; the turn reframes a night of
+barely registering as a disappearance, and the punch lands on the last words.
 
-## Run
+## How it works
 
-```
+`main.py` is deterministic and uses only the Python standard library. It
+validates the bounty gate (UTF-8, 1–200 characters, one line, one sentence)
+and writes exactly the line above to `/output/entry.txt` with no trailing
+newline.
+
+```sh
 python3 main.py
+cat /output/entry.txt
 ```
-
-Writes the line byte-exactly to `/output/entry.txt` (override the directory with `MAKEFUN_OUTPUT_DIR`). The program validates the gate locally before writing: UTF-8 round-trip, 1–200 characters, exactly one sentence, single line, no edge padding, punch closing the line. Deterministic across runs; standard library only.
